@@ -1,0 +1,6 @@
+com\store\inventory_management\entity\CategoryEntity.class
+com\store\inventory_management\repository\CategoryRepository.class
+com\store\inventory_management\service\CategoryService.class
+com\store\inventory_management\InventoryManagementApplication.class
+com\store\inventory_management\controller\CategoryController.class
+com\store\inventory_management\domain\CategoryDTO.class
